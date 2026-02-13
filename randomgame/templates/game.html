@@ -1,0 +1,10 @@
+<h2>Guess Game</h2>
+
+<form method="post">
+{% csrf_token %}
+<input name="number" maxlength="4">
+<button>Submit</button>
+</form>
+
+<h3>{{ clue }}</h3>
+<a href="/dashboard/">Back</a>
